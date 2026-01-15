@@ -1,0 +1,17 @@
+
+# Python dependencies
+phishing-env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Datasets (large files)
+*.csv
+!predictions_log.csv
+
+# Optional: exclude model if you want users to retrain, 
+# but for a portfolio demo, keeping the 9MB model is fine.
+# *.pkl
